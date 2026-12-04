@@ -38,6 +38,8 @@ Private work log. Not part of the public site (robots.txt has Disallow: /_seo/).
   - Files: ar-split-pdf-by-pages.html (new), ar.html, ar-split-pdf-book-chapters.html, ar-split-pdf-by-size.html, ar-split-pdf-by-bookmarks.html, ar-page-number-offset-calculator.html, sitemap.xml, _seo/log.md (new in repo).
   - Measure later: impressions for /ar-split-pdf-by-pages and queries containing "عدة ملفات" / "استخراج صفحات" in Search Console, 2–4 weeks after deploy.
 
+- 2026-12-04: Custom domains pdfbooksplit.com and www moved from the old Direct Upload project (pdfbooksplit) to the git project pdfbooksplit-git: push to main now deploys the live site. Added _redirects (/_seo/* -> / 301) so this log is not public (owner checked it redirects). IndexNow: all 16 sitemap URLs submitted from the owner's PowerShell, response 202 (accepted). Old project kept as a fallback for now.
+
 ## Pending (waiting for the owner)
 - Repo access for the scheduled task (push 403). Until fixed, every step ships as a patch file.
 - Apply the 2026-12-03 patch (or upload the zip), then URL Inspection → Request indexing for /ar-split-pdf-by-pages and /ar-split-pdf-by-bookmarks.
