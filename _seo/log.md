@@ -41,6 +41,8 @@ Private work log. Not part of the public site (robots.txt has Disallow: /_seo/).
 - 2026-12-04: Custom domains pdfbooksplit.com and www moved from the old Direct Upload project (pdfbooksplit) to the git project pdfbooksplit-git: push to main now deploys the live site. Added _redirects (/_seo/* -> / 301) so this log is not public (owner checked it redirects). IndexNow: all 16 sitemap URLs submitted from the owner's PowerShell, response 202 (accepted). Old project kept as a fallback for now.
 - 2026-12-04: Bing Webmaster Tools: pdfbooksplit.com is already added and verified (owner screenshot). Last 7 days: 4 impressions, 0 clicks. Queries and pages not yet seen.
 
+- 2026-12-04: Bing Keywords table (owner screenshot; date range not stated, 1 impression each): firstbook split (7), split pdf book by chapters (7), book to work on split pdf (1), spliting book pf (3), download book split (2), "download book split تحميل" (1, 1 click), spliting book pdf (4), split book in pdf (5), "download book split تحميل كتاب" (1), booklet pdf splitting (2, 1 click), spliting books (2), how to split text book (9), "موقع يقسم الكتب" (3), how to seperate the chapters from book (7), spliting book pdf internet archive (9). Pattern: queries say "book split/splitting books" rather than "pdf splitter"; several want to DOWNLOAD (تحميل); mixed Arabic+English queries. Bing sitemap last crawled 2026-10-19 (8 URLs); owner asked to resubmit.
+
 ## Pending (waiting for the owner)
 - Repo access for the scheduled task (push 403). Until fixed, every step ships as a patch file.
 - Apply the 2026-12-03 patch (or upload the zip), then URL Inspection → Request indexing for /ar-split-pdf-by-pages and /ar-split-pdf-by-bookmarks.
