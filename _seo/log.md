@@ -39,6 +39,7 @@ Private work log. Not part of the public site (robots.txt has Disallow: /_seo/).
   - Measure later: impressions for /ar-split-pdf-by-pages and queries containing "عدة ملفات" / "استخراج صفحات" in Search Console, 2–4 weeks after deploy.
 
 - 2026-12-04: Custom domains pdfbooksplit.com and www moved from the old Direct Upload project (pdfbooksplit) to the git project pdfbooksplit-git: push to main now deploys the live site. Added _redirects (/_seo/* -> / 301) so this log is not public (owner checked it redirects). IndexNow: all 16 sitemap URLs submitted from the owner's PowerShell, response 202 (accepted). Old project kept as a fallback for now.
+- 2026-12-04: Bing Webmaster Tools: pdfbooksplit.com is already added and verified (owner screenshot). Last 7 days: 4 impressions, 0 clicks. Queries and pages not yet seen.
 
 ## Pending (waiting for the owner)
 - Repo access for the scheduled task (push 403). Until fixed, every step ships as a patch file.
